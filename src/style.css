@@ -1,0 +1,5 @@
+/* Tailwind CSS is already included via CDN, so this file can be used for additional custom styles if needed */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
